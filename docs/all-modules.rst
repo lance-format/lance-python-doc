@@ -12,3 +12,7 @@ All Modules
 .. automodule:: lance.fragment
    :members:
    :undoc-members:
+
+.. automodule:: lance.lance
+   :members:
+   :undoc-members:
